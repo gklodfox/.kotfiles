@@ -1,7 +1,3 @@
-[submodule "fox-dunst-config"]
-	path = fox-dunst-config
-	url = https://github.com/gklodfox/fox-dunst-config.git
-	branch = master
 [submodule "fox-fish-config"]
 	path = fox-fish-config
 	url = https://github.com/gklodfox/fox-fish-config.git
@@ -33,3 +29,9 @@
 [submodule "fox-hypr-config"]
 	path = fox-hypr-config
 	url = https://github.com/gklodfox/fox-hypr-config.git
+[submodule "fox-i3status-config"]
+	path = fox-i3status-config
+	url = https://github.com/gklodfox/fox-i3status-config.git
+[submodule "fox-dunst-config"]
+	path = fox-dunst-config
+	url = https://github.com/gklodfox/fox-dunst-config.git

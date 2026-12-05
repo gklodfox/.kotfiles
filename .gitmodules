@@ -35,3 +35,6 @@
 [submodule "fox-dunst-config"]
 	path = fox-dunst-config
 	url = https://github.com/gklodfox/fox-dunst-config.git
+[submodule "fox-sway-config"]
+	path = fox-sway-config
+	url = https://github.com/gklodfox/fox-sway-config.git
